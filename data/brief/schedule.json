@@ -1,10 +1,10 @@
 {
 "v": 3,
-"at": "2026-11-24T04:05:09.000Z",
-"built": "2026-11-24T04:05:09.000Z",
-"synced": "2026-11-30",
-"from": "2026-11-23",
-"to": "2027-01-08",
+"at": "2026-11-30T01:38:34.067Z",
+"built": "2026-11-30T01:38:35.453Z",
+"synced": "2026-12-01",
+"from": "2026-11-29",
+"to": "2027-01-14",
 "stale_days": [],
 "types": [
 {
@@ -29,136 +29,6 @@
 }
 ],
 "rows": [
-{
-"t": "cacc8vj1",
-"ti": "손지원",
-"sc": "",
-"d": [
-{
-"l": "휴가",
-"v": "2026-11-23",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "ue2uoc3t",
-"ti": "C227 Core graphic TEST 오더 납기 (TEXPIA 2)",
-"sc": "",
-"d": [
-{
-"l": "기타",
-"v": "2026-11-23",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "ue2uoc3t",
-"ti": "C2'27 Mesh short -> WB Lining부분 Sample 발송 to designer",
-"sc": "",
-"d": [
-{
-"l": "기타",
-"v": "2026-11-24",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "cacc8vj1",
-"ti": "윤진성",
-"sc": "",
-"d": [
-{
-"l": "반차(오후)",
-"v": "2026-11-25",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "cacc8vj1",
-"ti": "김유민",
-"sc": "",
-"d": [
-{
-"l": "반차(오후)",
-"v": "2026-11-27",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Classic Graphic Tee (In-season Test Model)",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Fabric Commit Due Date",
-"v": "2026-11-27",
-"oi": 2
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Classic Graphic Tee (In-season Test Model)",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Align Due Date",
-"v": "2026-11-27",
-"oi": 3
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Oversized Graphic Tee (In-Season Test Model)",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Fabric Commit Due Date",
-"v": "2026-11-27",
-"oi": 2
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Oversized Graphic Tee (In-Season Test Model)",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Align Due Date",
-"v": "2026-11-27",
-"oi": 3
-}
-],
-"info": []
-},
-{
-"t": "ue2uoc3t",
-"ti": "C227 Core graphic TEST 오더 공장에서 실제 출고일 (TEXPIA 2)",
-"sc": "",
-"d": [
-{
-"l": "기타",
-"v": "2026-11-27",
-"oi": 999
-}
-],
-"info": []
-},
 {
 "t": "9x3me2q3",
 "ti": "Item Presentation Ready",
@@ -529,6 +399,19 @@
 ]
 },
 {
+"t": "cacc8vj1",
+"ti": "손지원",
+"sc": "",
+"d": [
+{
+"l": "반차(오후)",
+"v": "2026-12-04",
+"oi": 999
+}
+],
+"info": []
+},
+{
 "t": "6ig6jc9d",
 "ti": "SS Classic Graphic Tee (Bulk Order 62%)",
 "sc": "2027 C2",
@@ -672,6 +555,32 @@
 "info": []
 },
 {
+"t": "6ig6jc9d",
+"ti": "Core + Halloween Fleece bottom",
+"sc": "2027 C3",
+"d": [
+{
+"l": "Vendor Pre-ISU",
+"v": "2026-12-06",
+"oi": 3
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "Core + Halloween Fleece tops",
+"sc": "2027 C3",
+"d": [
+{
+"l": "Vendor Pre-ISU",
+"v": "2026-12-06",
+"oi": 4
+}
+],
+"info": []
+},
+{
 "t": "9x3me2q3",
 "ti": "POG Build",
 "sc": "C327 JUN W5",
@@ -758,32 +667,6 @@
 "v": "2026-12-11"
 }
 ]
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core + Halloween Fleece bottom",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Pre-ISU",
-"v": "2026-12-06",
-"oi": 3
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core + Halloween Fleece tops",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Pre-ISU",
-"v": "2026-12-06",
-"oi": 4
-}
-],
-"info": []
 },
 {
 "t": "6ig6jc9d",
@@ -955,6 +838,19 @@
 "info": []
 },
 {
+"t": "6ig6jc9d",
+"ti": "Warp Knit Jogger",
+"sc": "2027 C3",
+"d": [
+{
+"l": "Vendor Pre-ISU",
+"v": "2026-12-13",
+"oi": 3
+}
+],
+"info": []
+},
+{
 "t": "9x3me2q3",
 "ti": "Design & Development Brief sent to Extended Partners",
 "sc": "C427 OCT W1",
@@ -1063,19 +959,6 @@
 "v": "2027-01-08"
 }
 ]
-},
-{
-"t": "6ig6jc9d",
-"ti": "Warp Knit Jogger",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Pre-ISU",
-"v": "2026-12-13",
-"oi": 3
-}
-],
-"info": []
 },
 {
 "t": "9x3me2q3",
@@ -1448,6 +1331,19 @@
 "info": []
 },
 {
+"t": "6ig6jc9d",
+"ti": "Core+ Raglan Graphic",
+"sc": "2027 C3",
+"d": [
+{
+"l": "Vendor Pre-ISU",
+"v": "2026-12-27",
+"oi": 4
+}
+],
+"info": []
+},
+{
 "t": "9x3me2q3",
 "ti": "Vendor Marketing Samples ordered",
 "sc": "C327 JUN W5",
@@ -1468,19 +1364,6 @@
 "v": "2027-01-01"
 }
 ]
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core+ Raglan Graphic",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Pre-ISU",
-"v": "2026-12-27",
-"oi": 4
-}
-],
-"info": []
 },
 {
 "t": "ue2uoc3t",
@@ -1831,6 +1714,76 @@
 "l": "CMS Due Date",
 "v": "2027-01-08",
 "oi": 5
+}
+],
+"info": []
+},
+{
+"t": "9x3me2q3",
+"ti": "Inventory System Set Up Validation",
+"sc": "C227 APR W4",
+"d": [
+{
+"l": "C227 APR W4",
+"v": "2027-01-10",
+"oi": 0
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "INVENTORY"
+},
+{
+"l": "DUE",
+"v": "2027-07-09"
+}
+]
+},
+{
+"t": "9x3me2q3",
+"ti": "TPR Meeting",
+"sc": "C327 JUN W5",
+"d": [
+{
+"l": "C327 JUN W5",
+"v": "2027-01-10",
+"oi": 1
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "SOURCING"
+},
+{
+"l": "DUE",
+"v": "2027-01-22"
+}
+]
+},
+{
+"t": "6ig6jc9d",
+"ti": "Warp Knit Jogger",
+"sc": "2027 C3",
+"d": [
+{
+"l": "PO Due Date",
+"v": "2027-01-11",
+"oi": 5
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Relaxed Tee Stripe/AOP",
+"sc": "2027 C3",
+"d": [
+{
+"l": "APEX Map/ Drill",
+"v": "2027-01-11",
+"oi": 0
 }
 ],
 "info": []
