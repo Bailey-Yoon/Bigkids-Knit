@@ -1,14 +1,14 @@
 {
  "degraded": false,
- "marketDataDate": "2026-11-27",
- "snapshotDate": "2026-11-29",
+ "marketDataDate": "2026-11-30",
+ "snapshotDate": "2026-11-30",
  "sources": [
   "vercel",
   "yahoo"
  ],
  "tiles": [
   {
-   "changePct": 0.5304062005605681,
+   "changePct": 2.3226596844697043,
    "comment": "",
    "key": "usCotton",
    "label": "U.S. Cotton",
@@ -58,22 +58,22 @@
    "unit": "¢/lb"
   },
   {
-   "changePct": -0.7170175704918965,
+   "changePct": 1.1434739383818977,
    "comment": "",
    "key": "wti",
    "label": "WTI Crude",
    "note": "NYMEX",
-   "price": 83.08,
+   "price": 84.03,
    "source": "yahoo:CL=F",
    "unit": "USD/bbl"
   },
   {
-   "changePct": -4.819784496789319,
+   "changePct": -3.8663058958654823,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
    "note": "Global benchmark",
-   "price": 90.84,
+   "price": 91.75,
    "source": "yahoo:BZ=F",
    "unit": "USD/bbl"
   }
