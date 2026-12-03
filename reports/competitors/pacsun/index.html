@@ -116,18 +116,22 @@ a.bcard .foot span{font-size:11px;color:var(--sub);display:block}
 @media(max-width:760px){ .info{grid-template-columns:1fr} }
 @media(max-width:640px){ .hero{padding:18px} .hero h1{font-size:22px}
   table.rt img.ph{width:60px;height:60px} .imp{max-width:120px} }
-/* 엑셀 내려받기 (2026-12-03) */
-a.xlb{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:10px 16px;background:var(--grp);
-  color:#fff;border-radius:var(--r-md);font-size:13.5px;font-weight:600;text-decoration:none;box-shadow:var(--sh-1)}
-a.xlb:hover{background:var(--grp-deep);color:#fff}
-a.xlb small{font-weight:500;font-size:12px;opacity:.9}
+/* 신상 엑셀 카드 — Target 랜딩(reports/bigboys/)의 a.xl 과 같은 모양 (2026-12-03) */
+a.xl,div.xl{display:flex;align-items:center;gap:10px;margin:0 0 16px;padding:9px 14px;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r-md);font-size:13px;line-height:1.45;color:var(--ink);text-decoration:none;transition:box-shadow .14s}
+a.xl:hover{box-shadow:var(--sh-1)}
+.xl .xi{font-size:16px;line-height:1;flex:none}
+.xl .xt{color:var(--sub);flex:1;min-width:0}
+.xl .xt b{color:var(--ink);font-weight:700;margin-right:4px}
+.xl .xg{flex:none;font-size:12px;font-weight:700;color:#fff;background:var(--grp);padding:5px 11px;border-radius:var(--r-sm);white-space:nowrap}
+@media(max-width:640px){ .xl{flex-wrap:wrap} .xl .xg{width:100%;text-align:center} }
 </style>
 </head>
 <body class="asp">
 <div class="topbar"><a class="brand" href="/Bigkids-Knit/">📊 Big Kids Hub</a><span class="sep">|</span><a href="/Bigkids-Knit/reports/competitors/">🏷️ Competitor · ✨ Aspirational</a><span class="sep">|</span><a class="here" href="/Bigkids-Knit/reports/competitors/pacsun/">✨ Pacsun</a></div><a class="fab" href="/Bigkids-Knit/" title="Big Kids Hub">📊</a>
 <div class="wrap">
 <div class="hero"><div class="eyebrow">ASPIRATIONAL · 격주 트래킹</div><h1><img class="logo" src="/Bigkids-Knit/assets/logos/pacsun.svg" alt="">Pacsun</h1><div class="meta">Pacsun Kids · 키즈 신상 · 정가 / 판매가 · 컬러웨이 · 소재 (격주)</div></div>
-<a class="xlb" href="Pacsun_Kids_2026-11-16.xlsx" download>⬇ 엑셀 내려받기 <small>최신 회차 2026-11-16 · 전 품목 · 신상 · 가격 변동 · 9 KB</small></a>
+<a class="xl" href="Pacsun_Kids_NewArrivals_2026-11-16.xlsx" download title="바이어 양식 엑셀 · 신상만"><span class="xi">&#128202;</span><span class="xt"><b>신상 엑셀</b>13건 &middot; 바이어 양식(Target 과 같음) &middot; Colorways · 스와치 포함 &middot; 75 KB<br>2026-11-16 기준 &middot; <b>매 회차 최신 한 개만 둡니다</b></span><span class="xg">&#11015; 내려받기</span></a>
 <div class="info"><div class="box"><b>연령 구간</b> <span class="pct">(사이트 구간 · 분류 · 실제 사이즈)</span><table style="margin-top:6px"><tr><th>사이트 구간</th><th>분류</th><th>사이즈</th></tr><tr><td>Kids</td><td>Kids</td><td><b>4–16 (XS(4/5)–XXL(14/16))</b></td></tr></table></div><div class="box"><b>리뷰</b><br><span class="badge no">리뷰 없음</span> 사이트에 소비자 리뷰가 없다 — 리뷰 칸을 두지 않는다<br><br><b>통화</b> USD · <b>출처</b> <a href="https://www.pacsun.com" target="_blank" rel="noopener">www.pacsun.com</a><ul><li>2026-11-16 추가 (사용자 요청). 미국 브랜드 — 달러 그대로 적는다</li><li>⚠ 사이트가 자동 접속을 봇 확인으로 막는다 — 우회하지 않고 <b>사용자 Chrome</b> 으로 읽었다 (한국 접속이면 해외 매장·원화가 떠서 사이트 하단 국가 설정을 미국으로 바꿨다)</li><li>키즈는 편집숍 구성이다 — 사용자 지시로 <b>자체 브랜드만</b> 본다. Fear of God ESSENTIALS · adidas · Santa Cruz · Vans · 라이선스(Formula 1 · FORD · The Met …)는 제외 (신상 91 타일 중 자체 브랜드 22 타일 · 15 스타일)</li><li>사용자 지시로 <b>Jeans · Outerwear · Hat · Shoes 제외</b> (이번 회차 Jeans 2 스타일 제외)</li><li>같은 상품이 컬러별 타일로 나뉘어 있어 상품 단위로 묶어 컬러웨이로 셌다. 소재 % 는 상품 페이지 특징 목록</li><li>사이트에 리뷰(Yotpo)는 있지만 위젯이 그리는 값이라 받지 않는다</li></ul></div></div>
 
 <h2>회차</h2>
