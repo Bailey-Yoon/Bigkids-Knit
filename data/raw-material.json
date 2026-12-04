@@ -1,6 +1,6 @@
 {
  "degraded": false,
- "marketDataDate": "2026-12-03",
+ "marketDataDate": "2026-12-04",
  "snapshotDate": "2026-12-04",
  "sources": [
   "vercel",
@@ -8,7 +8,7 @@
  ],
  "tiles": [
   {
-   "changePct": 0.7412597744442004,
+   "changePct": 0.5432873103267439,
    "comment": "",
    "key": "usCotton",
    "label": "U.S. Cotton",
@@ -18,62 +18,62 @@
    "unit": "¢/lb"
   },
   {
-   "changePct": 1.0,
-   "comment": "신장 지역의 수확량 감소 및 재배 면적 축소 우려",
+   "changePct": null,
+   "comment": "",
    "key": "chinaCotton",
    "label": "China Cotton",
    "note": "주간 리포트",
-   "price": 117.79,
+   "price": 114.64,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": 3.98,
-   "comment": "강우량 부족으로 인한 신곡 수확지연 우려",
+   "changePct": null,
+   "comment": "",
    "key": "indiaCotton",
    "label": "India Cotton",
    "note": "주간 리포트",
-   "price": 95.86,
+   "price": 91.17,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": 4.14,
-   "comment": "유가 상승과 주원료 (PTA,MEG) 및 물류 비용 급등",
+   "changePct": null,
+   "comment": "",
    "key": "psf",
    "label": "PSF",
    "note": "주간 리포트",
-   "price": 61.37,
+   "price": 58.33,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": 0.52,
-   "comment": "실제수요 부진으로 인한 가격 상승 제한",
+   "changePct": null,
+   "comment": "",
    "key": "dty",
    "label": "DTY",
    "note": "주간 리포트",
-   "price": 70.67,
+   "price": 67.59,
    "source": "vercel:weekly",
    "unit": "¢/lb"
   },
   {
-   "changePct": -3.0118380596727543,
+   "changePct": -2.133713368099108,
    "comment": "",
    "key": "wti",
    "label": "WTI Crude",
    "note": "NYMEX",
-   "price": 84.37,
+   "price": 82.56,
    "source": "yahoo:CL=F",
    "unit": "USD/bbl"
   },
   {
-   "changePct": -5.433758241434592,
+   "changePct": -2.227245951183692,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
    "note": "Global benchmark",
-   "price": 90.15,
+   "price": 90.87,
    "source": "yahoo:BZ=F",
    "unit": "USD/bbl"
   }
