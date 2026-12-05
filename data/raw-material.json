@@ -1,19 +1,19 @@
 {
  "degraded": false,
  "marketDataDate": "2026-12-04",
- "snapshotDate": "2026-12-04",
+ "snapshotDate": "2026-12-05",
  "sources": [
   "vercel",
   "yahoo"
  ],
  "tiles": [
   {
-   "changePct": 0.5432873103267439,
+   "changePct": 0.473931168240979,
    "comment": "",
    "key": "usCotton",
    "label": "U.S. Cotton",
    "note": "ICE Dec-26 선물",
-   "price": 86.98,
+   "price": 86.92,
    "source": "yahoo:CTZ26.NYB",
    "unit": "¢/lb"
   },
@@ -58,22 +58,22 @@
    "unit": "¢/lb"
   },
   {
-   "changePct": -2.133713368099108,
+   "changePct": -1.4343297790387657,
    "comment": "",
    "key": "wti",
    "label": "WTI Crude",
    "note": "NYMEX",
-   "price": 82.56,
+   "price": 83.15,
    "source": "yahoo:CL=F",
    "unit": "USD/bbl"
   },
   {
-   "changePct": -2.227245951183692,
+   "changePct": -1.6139470647764664,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
    "note": "Global benchmark",
-   "price": 90.87,
+   "price": 91.44,
    "source": "yahoo:BZ=F",
    "unit": "USD/bbl"
   }
