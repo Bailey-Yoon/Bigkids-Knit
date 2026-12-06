@@ -1,14 +1,14 @@
 {
  "degraded": false,
  "marketDataDate": "2026-12-04",
- "snapshotDate": "2026-12-05",
+ "snapshotDate": "2026-12-06",
  "sources": [
   "vercel",
   "yahoo"
  ],
  "tiles": [
   {
-   "changePct": 0.473931168240979,
+   "changePct": -0.20665726437937046,
    "comment": "",
    "key": "usCotton",
    "label": "U.S. Cotton",
@@ -68,12 +68,12 @@
    "unit": "USD/bbl"
   },
   {
-   "changePct": -1.6139470647764664,
+   "changePct": -1.4095141026407243,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
    "note": "Global benchmark",
-   "price": 91.44,
+   "price": 91.63,
    "source": "yahoo:BZ=F",
    "unit": "USD/bbl"
   }
