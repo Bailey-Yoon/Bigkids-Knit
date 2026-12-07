@@ -1,10 +1,10 @@
 {
 "v": 3,
-"at": "2026-12-04T08:57:21.488Z",
-"built": "2026-12-04T08:57:23.325Z",
-"synced": "2026-12-07",
-"from": "2026-12-03",
-"to": "2027-01-18",
+"at": "2026-12-07T06:38:14.955Z",
+"built": "2026-12-07T06:38:16.612Z",
+"synced": "2026-12-08",
+"from": "2026-12-06",
+"to": "2027-01-21",
 "stale_days": [],
 "types": [
 {
@@ -29,184 +29,6 @@
 }
 ],
 "rows": [
-{
-"t": "9x3me2q3",
-"ti": "Division Strategy + Concept",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-03",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "BUYING · DESIGN · DIRECTORS"
-},
-{
-"l": "DUE",
-"v": "2026-12-03"
-}
-]
-},
-{
-"t": "cacc8vj1",
-"ti": "손지원",
-"sc": "",
-"d": [
-{
-"l": "반차(오후)",
-"v": "2026-12-04",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Classic Graphic Tee (Bulk Order 62%)",
-"sc": "2027 C2",
-"d": [
-{
-"l": "Fabric Commit Due Date",
-"v": "2026-12-04",
-"oi": 2
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Classic Graphic Tee (Bulk Order 62%)",
-"sc": "2027 C2",
-"d": [
-{
-"l": "Vendor Align Due Date",
-"v": "2026-12-04",
-"oi": 3
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Oversized Graphic Tee (Bulk Order 62%)",
-"sc": "2027 C2",
-"d": [
-{
-"l": "Fabric Commit Due Date",
-"v": "2026-12-04",
-"oi": 2
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Oversized Graphic Tee (Bulk Order 62%)",
-"sc": "2027 C2",
-"d": [
-{
-"l": "Vendor Align Due Date",
-"v": "2026-12-04",
-"oi": 3
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Relaxed Tee Stripe/AOP",
-"sc": "2027 C2",
-"d": [
-{
-"l": "PO Due Date",
-"v": "2026-12-04",
-"oi": 6
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core + Halloween Fleece bottom",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Align Due Date",
-"v": "2026-12-04",
-"oi": 2
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Classic Graphic Tee (In-season Test Model)",
-"sc": "2027 C3",
-"d": [
-{
-"l": "CMS Due Date",
-"v": "2026-12-04",
-"oi": 5
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Oversized Graphic Tee (In-Season Test Model)",
-"sc": "2027 C3",
-"d": [
-{
-"l": "CMS Due Date",
-"v": "2026-12-04",
-"oi": 5
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core + Halloween Fleece tops",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Fabric Commit Due Date",
-"v": "2026-12-04",
-"oi": 2
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core + Halloween Fleece tops",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Align Due Date",
-"v": "2026-12-04",
-"oi": 3
-}
-],
-"info": []
-},
-{
-"t": "ue2uoc3t",
-"ti": "C3'27 Test order 원단 출고하라고 체이스 하기 (라인 12/15)",
-"sc": "",
-"d": [
-{
-"l": "기타",
-"v": "2026-12-04",
-"oi": 999
-}
-],
-"info": []
-},
 {
 "t": "6ig6jc9d",
 "ti": "Core + Halloween Fleece bottom",
@@ -710,6 +532,19 @@
 "info": []
 },
 {
+"t": "cacc8vj1",
+"ti": "최희재",
+"sc": "",
+"d": [
+{
+"l": "반차(오후)",
+"v": "2026-12-18",
+"oi": 999
+}
+],
+"info": []
+},
+{
 "t": "6ig6jc9d",
 "ti": "SS Classic Graphic Tee (Bulk Order 62%)",
 "sc": "2027 C2",
@@ -860,6 +695,19 @@
 "d": [
 {
 "l": "휴가",
+"v": "2026-12-22",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "cacc8vj1",
+"ti": "최희재",
+"sc": "",
+"d": [
+{
+"l": "반차(오후)",
 "v": "2026-12-22",
 "oi": 999
 }
