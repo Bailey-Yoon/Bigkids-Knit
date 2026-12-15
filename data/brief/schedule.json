@@ -1,10 +1,10 @@
 {
 "v": 3,
-"at": "2026-12-14T04:28:10.893Z",
-"built": "2026-12-14T04:28:12.715Z",
-"synced": "2026-12-15",
-"from": "2026-12-13",
-"to": "2027-01-28",
+"at": "2026-12-15T03:09:09.782Z",
+"built": "2026-12-15T03:09:10.908Z",
+"synced": "2026-12-16",
+"from": "2026-12-14",
+"to": "2027-01-29",
 "stale_days": [],
 "types": [
 {
@@ -26,132 +26,14 @@
 "id": "ue2uoc3t",
 "name": "기타 메모",
 "adapter": ""
+},
+{
+"id": "qlngue2i",
+"name": "C427 PROTO",
+"adapter": ""
 }
 ],
 "rows": [
-{
-"t": "6ig6jc9d",
-"ti": "Warp Knit Jogger",
-"sc": "2027 C3",
-"d": [
-{
-"l": "Vendor Pre-ISU",
-"v": "2026-12-13",
-"oi": 3
-}
-],
-"info": []
-},
-{
-"t": "9x3me2q3",
-"ti": "Design & Development Brief sent to Extended Partners",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-13",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "DESIGN · TECH DEV"
-},
-{
-"l": "DUE",
-"v": "2026-12-18"
-}
-]
-},
-{
-"t": "9x3me2q3",
-"ti": "Align on EOF direction for new development",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-13",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "DESIGN · TECH DEV"
-},
-{
-"l": "DUE",
-"v": "2026-12-18"
-}
-]
-},
-{
-"t": "9x3me2q3",
-"ti": "Sample Yardage Requests Sent",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-13",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "DESIGN · VENDOR"
-},
-{
-"l": "DUE",
-"v": "2026-12-18"
-}
-]
-},
-{
-"t": "9x3me2q3",
-"ti": "Negotiated Fabric Cost Summary Available",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-13",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "FE · SOURCING"
-},
-{
-"l": "DUE",
-"v": "2026-12-23"
-}
-]
-},
-{
-"t": "9x3me2q3",
-"ti": "Sourcing Negotiations",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-13",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "SOURCING"
-},
-{
-"l": "DUE",
-"v": "2027-01-08"
-}
-]
-},
 {
 "t": "cacc8vj1",
 "ti": "김유민",
@@ -296,6 +178,32 @@
 "l": "CMS Due Date",
 "v": "2026-12-18",
 "oi": 5
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Sample Yardage Requests Sent",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2026-12-18",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Sample Yardage Requests Sent",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2026-12-18",
+"oi": 999
 }
 ],
 "info": []
@@ -451,6 +359,32 @@
 "d": [
 {
 "l": "휴가",
+"v": "2026-12-23",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Route Artwork, Wash, Lab Dips & Trim Requests",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2026-12-23",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Route Artwork, Wash, Lab Dips & Trim Requests",
+"sc": "",
+"d": [
+{
+"l": "End Date",
 "v": "2026-12-23",
 "oi": 999
 }
@@ -753,6 +687,32 @@
 "info": []
 },
 {
+"t": "qlngue2i",
+"ti": "Sample Direction Sent (Physical)",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2026-12-31",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Sample Direction Sent (Physical)",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2026-12-31",
+"oi": 999
+}
+],
+"info": []
+},
+{
 "t": "ue2uoc3t",
 "ti": "과테말라 지사 연말연휴 기간. (업체 휴무 일정도 지사 연휴 일정과 동일)",
 "sc": "",
@@ -928,6 +888,19 @@
 ]
 },
 {
+"t": "qlngue2i",
+"ti": "Unit Projections Completed",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2027-01-03",
+"oi": 999
+}
+],
+"info": []
+},
+{
 "t": "ue2uoc3t",
 "ti": "과테말라 지사 연말연휴 기간. (업체 휴무 일정도 지사 연휴 일정과 동일)",
 "sc": "",
@@ -1002,6 +975,19 @@
 "info": []
 },
 {
+"t": "qlngue2i",
+"ti": "Unit Projections Completed",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2027-01-09",
+"oi": 999
+}
+],
+"info": []
+},
+{
 "t": "9x3me2q3",
 "ti": "Inventory System Set Up Validation",
 "sc": "C227 APR W4",
@@ -1044,6 +1030,19 @@
 "v": "2027-01-22"
 }
 ]
+},
+{
+"t": "qlngue2i",
+"ti": "Negotiated Fabric Cost Summary Available",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2027-01-10",
+"oi": 999
+}
+],
+"info": []
 },
 {
 "t": "cacc8vj1",
@@ -1106,6 +1105,45 @@
 "l": "Vendor Align Due Date",
 "v": "2027-01-15",
 "oi": 3
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "PIDs & ETAs Due from Vendors",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2027-01-15",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "PIDs & ETAs Due from Vendors",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2027-01-15",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Negotiated Fabric Cost Summary Available",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2027-01-16",
+"oi": 999
 }
 ],
 "info": []
@@ -1237,6 +1275,32 @@
 "info": []
 },
 {
+"t": "qlngue2i",
+"ti": "Initial CADs Due",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2027-01-22",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Initial CADs Due",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2027-01-22",
+"oi": 999
+}
+],
+"info": []
+},
+{
 "t": "6ig6jc9d",
 "ti": "SS Classic Graphic Tee (R&R Replen Order 36%)",
 "sc": "2027 C2",
@@ -1271,6 +1335,162 @@
 "l": "Vendor Pre-ISU",
 "v": "2027-01-24",
 "oi": 4
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Development Submissions & Costing Due",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2027-01-24",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Artwork Strike-offs, Wash, Lab Dip & Trim Development Requests Due to Target HQ",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2027-01-24",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "[Vendor Deadline] Development Submissions & Costing to TSSHK",
+"sc": "",
+"d": [
+{
+"l": "Start Date",
+"v": "2027-01-25",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "[Vendor Deadline] Development Submissions & Costing to TSSHK",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2027-01-25",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Classic Graphic Tee (R&R Replen Order 36%)",
+"sc": "2027 C2",
+"d": [
+{
+"l": "CMS Due Date",
+"v": "2027-01-29",
+"oi": 5
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Oversized Graphic Tee (R&R Replen Order 36%)",
+"sc": "2027 C2",
+"d": [
+{
+"l": "CMS Due Date",
+"v": "2027-01-29",
+"oi": 5
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Relaxed Tee Stripe/AOP",
+"sc": "2027 C3",
+"d": [
+{
+"l": "CMS Due Date",
+"v": "2027-01-29",
+"oi": 5
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Classic Graphic Tee (Bulk Order)",
+"sc": "2027 C3",
+"d": [
+{
+"l": "APEX Map/ Drill",
+"v": "2027-01-29",
+"oi": 0
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Oversized Graphic Tee (Bulk Order)",
+"sc": "2027 C3",
+"d": [
+{
+"l": "APEX Map/ Drill",
+"v": "2027-01-29",
+"oi": 0
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "Core+ Raglan Graphic",
+"sc": "2027 C3",
+"d": [
+{
+"l": "PO Due Date",
+"v": "2027-01-29",
+"oi": 6
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Development Submissions & Costing Due",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2027-01-29",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "qlngue2i",
+"ti": "Artwork Strike-offs, Wash, Lab Dip & Trim Development Requests Due to Target HQ",
+"sc": "",
+"d": [
+{
+"l": "End Date",
+"v": "2027-01-29",
+"oi": 999
 }
 ],
 "info": []
