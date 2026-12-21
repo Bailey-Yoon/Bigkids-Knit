@@ -1,10 +1,10 @@
 {
 "v": 3,
-"at": "2026-12-16T01:12:27.029Z",
-"built": "2026-12-16T01:12:28.698Z",
-"synced": "2026-12-21",
-"from": "2026-12-15",
-"to": "2027-01-30",
+"at": "2026-12-21T09:09:28.168Z",
+"built": "2026-12-21T09:09:29.953Z",
+"synced": "2026-12-22",
+"from": "2026-12-20",
+"to": "2027-02-04",
 "stale_days": [],
 "types": [
 {
@@ -34,180 +34,6 @@
 }
 ],
 "rows": [
-{
-"t": "cacc8vj1",
-"ti": "김유민",
-"sc": "",
-"d": [
-{
-"l": "반차(오후)",
-"v": "2026-12-15",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "cacc8vj1",
-"ti": "박헌범",
-"sc": "",
-"d": [
-{
-"l": "휴가",
-"v": "2026-12-16",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "9x3me2q3",
-"ti": "Sample Yardage Handoff to PDS",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-16",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "DESIGN · PDS"
-},
-{
-"l": "DUE",
-"v": "2026-12-18"
-}
-]
-},
-{
-"t": "cacc8vj1",
-"ti": "박수진 연차",
-"sc": "",
-"d": [
-{
-"l": "휴가",
-"v": "2026-12-17",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "9x3me2q3",
-"ti": "Development Check In",
-"sc": "C427 OCT W1",
-"d": [
-{
-"l": "C427 OCT W1",
-"v": "2026-12-17",
-"oi": 2
-}
-],
-"info": [
-{
-"l": "담당",
-"v": "DESIGN · L7+"
-},
-{
-"l": "DUE",
-"v": "2026-12-17"
-}
-]
-},
-{
-"t": "cacc8vj1",
-"ti": "최희재",
-"sc": "",
-"d": [
-{
-"l": "반차(오후)",
-"v": "2026-12-18",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Classic Graphic Tee (Bulk Order 62%)",
-"sc": "2027 C2",
-"d": [
-{
-"l": "PO Due Date",
-"v": "2026-12-18",
-"oi": 6
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "SS Oversized Graphic Tee (Bulk Order 62%)",
-"sc": "2027 C2",
-"d": [
-{
-"l": "PO Due Date",
-"v": "2026-12-18",
-"oi": 6
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core + Halloween Fleece bottom",
-"sc": "2027 C3",
-"d": [
-{
-"l": "CMS Due Date",
-"v": "2026-12-18",
-"oi": 4
-}
-],
-"info": []
-},
-{
-"t": "6ig6jc9d",
-"ti": "Core + Halloween Fleece tops",
-"sc": "2027 C3",
-"d": [
-{
-"l": "CMS Due Date",
-"v": "2026-12-18",
-"oi": 5
-}
-],
-"info": []
-},
-{
-"t": "qlngue2i",
-"ti": "Sample Yardage Requests Sent",
-"sc": "",
-"d": [
-{
-"l": "Start Date",
-"v": "2026-12-18",
-"oi": 999
-}
-],
-"info": []
-},
-{
-"t": "qlngue2i",
-"ti": "Sample Yardage Requests Sent",
-"sc": "",
-"d": [
-{
-"l": "End Date",
-"v": "2026-12-18",
-"oi": 999
-}
-],
-"info": []
-},
 {
 "t": "9x3me2q3",
 "ti": "Commit",
@@ -576,6 +402,19 @@
 "d": [
 {
 "l": "휴가",
+"v": "2026-12-28",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "cacc8vj1",
+"ti": "박수진",
+"sc": "",
+"d": [
+{
+"l": "반반차(오전)",
 "v": "2026-12-28",
 "oi": 999
 }
@@ -1507,6 +1346,177 @@
 }
 ],
 "info": []
+},
+{
+"t": "ue2uoc3t",
+"ti": "C4'27 Sample due date (Color run / Single)",
+"sc": "",
+"d": [
+{
+"l": "기타",
+"v": "2027-01-29",
+"oi": 999
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Classic Graphic Tee (Bulk Order)",
+"sc": "2027 C3",
+"d": [
+{
+"l": "Vendor Pre-ISU",
+"v": "2027-01-31",
+"oi": 4
+}
+],
+"info": []
+},
+{
+"t": "6ig6jc9d",
+"ti": "SS Oversized Graphic Tee (Bulk Order)",
+"sc": "2027 C3",
+"d": [
+{
+"l": "Vendor Pre-ISU",
+"v": "2027-01-31",
+"oi": 4
+}
+],
+"info": []
+},
+{
+"t": "9x3me2q3",
+"ti": "NCF Identification and EOS Maintenance",
+"sc": "C227 APR W4",
+"d": [
+{
+"l": "C227 APR W4",
+"v": "2027-01-31",
+"oi": 0
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "BUYING · INVENTORY · PLANNING"
+},
+{
+"l": "DUE",
+"v": "2027-04-04"
+}
+]
+},
+{
+"t": "9x3me2q3",
+"ti": "Deadline to Send 3D Requests",
+"sc": "C427 OCT W1",
+"d": [
+{
+"l": "C427 OCT W1",
+"v": "2027-01-31",
+"oi": 2
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "DESIGN · TECH DEV · VENDOR"
+},
+{
+"l": "DUE",
+"v": "2027-02-05"
+}
+]
+},
+{
+"t": "9x3me2q3",
+"ti": "Detailed VA/Commit/PO Timing Shared: CFT Connect",
+"sc": "C427 OCT W1",
+"d": [
+{
+"l": "C427 OCT W1",
+"v": "2027-01-31",
+"oi": 2
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "SOURCING"
+},
+{
+"l": "DUE",
+"v": "2027-02-05"
+}
+]
+},
+{
+"t": "9x3me2q3",
+"ti": "Packaging Art Planning",
+"sc": "C427 OCT W1",
+"d": [
+{
+"l": "C427 OCT W1",
+"v": "2027-01-31",
+"oi": 2
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "BUYING · DESIGN · PACKAGING"
+},
+{
+"l": "DUE",
+"v": "2027-02-05"
+}
+]
+},
+{
+"t": "9x3me2q3",
+"ti": "PIDs & ETAs due from Vendors",
+"sc": "C427 OCT W1",
+"d": [
+{
+"l": "C427 OCT W1",
+"v": "2027-01-31",
+"oi": 2
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "PSQR · TECH DEV · VENDOR"
+},
+{
+"l": "DUE",
+"v": "2027-02-05"
+}
+]
+},
+{
+"t": "9x3me2q3",
+"ti": "Initial CADs Due",
+"sc": "C427 OCT W1",
+"d": [
+{
+"l": "C427 OCT W1",
+"v": "2027-01-31",
+"oi": 2
+}
+],
+"info": [
+{
+"l": "담당",
+"v": "DESIGN"
+},
+{
+"l": "DUE",
+"v": "2027-02-05"
+}
+]
 }
 ]
 }
