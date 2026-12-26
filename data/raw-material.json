@@ -1,7 +1,7 @@
 {
  "degraded": false,
  "marketDataDate": "2026-12-24",
- "snapshotDate": "2026-12-25",
+ "snapshotDate": "2026-12-26",
  "sources": [
   "vercel",
   "yahoo"
@@ -68,7 +68,7 @@
    "unit": "USD/bbl"
   },
   {
-   "changePct": -2.6806414616387917,
+   "changePct": -2.841412957097766,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
