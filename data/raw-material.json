@@ -1,7 +1,7 @@
 {
  "degraded": false,
- "marketDataDate": "2026-12-29",
- "snapshotDate": "2026-12-29",
+ "marketDataDate": "2026-12-30",
+ "snapshotDate": "2026-12-30",
  "sources": [
   "vercel",
   "yahoo"
@@ -58,22 +58,22 @@
    "unit": "¢/lb"
   },
   {
-   "changePct": 1.3017907351321434,
+   "changePct": -0.595464719825888,
    "comment": "",
    "key": "wti",
    "label": "WTI Crude",
    "note": "NYMEX",
-   "price": 80.93,
+   "price": 78.46,
    "source": "yahoo:CL=F",
    "unit": "USD/bbl"
   },
   {
-   "changePct": -1.231282869762634,
+   "changePct": -3.155424258605481,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
    "note": "Global benchmark",
-   "price": 89.04,
+   "price": 86.55,
    "source": "yahoo:BZ=F",
    "unit": "USD/bbl"
   }
