@@ -1,7 +1,7 @@
 {
  "degraded": false,
  "marketDataDate": "2026-12-31",
- "snapshotDate": "2027-01-01",
+ "snapshotDate": "2027-01-02",
  "sources": [
   "vercel",
   "yahoo"
@@ -58,7 +58,7 @@
    "unit": "¢/lb"
   },
   {
-   "changePct": 5.605027966786357,
+   "changePct": -0.2844104597136937,
    "comment": "",
    "key": "wti",
    "label": "WTI Crude",
@@ -68,7 +68,7 @@
    "unit": "USD/bbl"
   },
   {
-   "changePct": 3.711365352186468,
+   "changePct": -0.07749565995316558,
    "comment": "",
    "key": "brent",
    "label": "Brent Crude",
